@@ -18,11 +18,31 @@ Publicera aldrig autentiseringsuppgifter, känslig information eller verkliga pe
 ## Log analysis (from Demo)
 
 Run from the project root:
-	
+```	
 	bash scripts/analyze-demo.sh
-
+```
 The report is saved in reports/demo-errors.txt
 
-# Space for L2
+## Backup & Config
+
+Run from project root:
+
+```
+bash scripts/backup-demo.sh
+bash scripts/configure-demo.sh
+```
+
+backups stored in backups/
 
 ## Ansible demo	
+Run from project root:
+```
+ansible-playbook -i ansible/inventory.yml ansible/demo.yml
+```
+Playbook creates backups/demo-managed, sets log_level=ERROR and applies directory/file permissions
+
+
+---
+Individuella uppgifter dokumentation:
+
+
